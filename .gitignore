@@ -1,0 +1,14 @@
+*.pdf
+*.ppt
+*.pptx
+*.pptm
+*.pps
+*.ppsx
+*.ppsm
+*.pot
+*.potx
+*.potm
+
+/data/
+/.venv/
+/.vscode/
